@@ -1,0 +1,26 @@
+[
+  {
+    "id": "first-meet",
+    "eyebrow": "01 · Where it began",
+    "title": "The Day We First Met",
+    "date": "1st December 2025",
+    "location": "Kolkata",
+    "note": "I got emotional the moment I saw you.",
+    "quote": "Everything started from this moment… I didn’t know it then, but my life was about to change.",
+    "imageLabel": "Your first photo together"
+  },
+  {
+    "id": "first-photo",
+    "eyebrow": "02 · A moment held still",
+    "title": "Our First Photo",
+    "quote": "We didn’t know this picture would become one of my favorite memories forever.",
+    "imageLabel": "Your first photo together"
+  },
+  {
+    "id": "engagement",
+    "eyebrow": "03 · Our forever began",
+    "title": "The Day I Got Engaged",
+    "quote": "A promise, a new chapter, and the most beautiful yes of my life.",
+    "imageLabel": "Your engagement photo"
+  }
+]
